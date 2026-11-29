@@ -16,10 +16,10 @@
             "language": "PHP",
             "license": "NOASSERTION",
             "last_commit": "2026-11-28T02:22:08Z",
-            "open_issues": 375,
+            "open_issues": 381,
             "owner": "mautic",
             "repo": "mautic",
-            "stars": 11132,
+            "stars": 11137,
             "topics": [
               "digital-experience-platform",
               "digitalexperienceplatform",
@@ -868,7 +868,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:15:28.913Z",
+    "last_updated": "2026-11-29T12:29:21.868Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Mautic Plugins, Blogs, Repositories and Themes",
